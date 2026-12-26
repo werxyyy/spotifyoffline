@@ -1,0 +1,22 @@
+name: SpotifyOffline
+options:
+  bundleIdPrefix: com.yourname
+targets:
+  SpotifyOffline:
+    type: application
+    platform: iOS
+    deploymentTarget: "12.0"
+    sources: [ios]
+    info:
+      path: ios/Info.plist
+      properties:
+        CFBundleURLTypes:
+          - CFBundleURLSchemes: [spotifyoffline]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.spotifyoffline
+        PRODUCT_NAME: SpotifyOffline
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
