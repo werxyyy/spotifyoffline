@@ -11,9 +11,6 @@ jobs:
       - name: List available Xcode versions
         run: ls /Applications | grep Xcode
 
-      - name: Pin old Xcode (iOS12 bootstrap crash fix)
-        run: sudo xcode-select -s /Applications/Xcode_14.3.1.app
-
       - name: Install xcodegen and ldid
         run: brew install xcodegen ldid
 
